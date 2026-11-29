@@ -70,3 +70,24 @@ body { margin: 0; background: #f6f8fb; color: #1f2937; }
 .analysis-chart { display: flex; align-items: flex-end; gap: 8px; height: 160px; padding: 12px 0; }
 .analysis-bar { flex: 1; border-radius: 4px 4px 0 0; background: var(--brand); min-width: 24px; position: relative; transition: height 0.4s; }
 .analysis-bar span { position: absolute; bottom: -20px; left: 50%; transform: translateX(-50%); font-size: 10px; color: var(--muted); white-space: nowrap; }
+/* 候选督办 */
+.candidate-modal { width: min(820px, 100%); }
+.candidate-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.candidate-hint { font-size: 13px; color: var(--muted); background: #f0f6ff; border: 1px solid #cfe1ff; border-radius: 6px; padding: 8px 10px; }
+.candidate-card { border: 1px solid var(--border); border-radius: 8px; padding: 12px; margin-bottom: 10px; }
+.candidate-card-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.candidate-window { font-size: 12px; color: var(--muted); }
+.candidate-problem { font-size: 13px; margin: 6px 0; }
+.candidate-facts { display: grid; grid-template-columns: 90px 1fr; gap: 4px 8px; margin: 0 0 8px; font-size: 13px; }
+.candidate-facts dt { color: var(--muted); font-size: 12px; }
+.candidate-facts dd { margin: 0; }
+.candidate-facts ul { margin: 0; padding-left: 18px; }
+.candidate-card-actions { display: flex; justify-content: flex-end; }
+.candidate-history { margin: 10px 0; font-size: 12px; color: var(--muted); }
+.candidate-history summary { cursor: pointer; }
+.candidate-history p { margin: 4px 0; }
+.candidate-links { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 10px; }
+.candidate-links h4 { margin: 0 0 8px; font-size: 14px; }
+.tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 10px; background: #eef2f7; color: #334155; }
+.tag.warn { background: #fff4e5; color: #b45309; }
+.btn[disabled] { opacity: 0.5; cursor: not-allowed; }
